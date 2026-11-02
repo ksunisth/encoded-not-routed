@@ -46,7 +46,7 @@ python extraction/extract.py --model qwen7b --format all --gpu 0
 
 ### Phase 3 — Linear Probing
 
-Trains leave-one-out logistic regression probes at every layer, reports corrected AUROC.
+Trains leave-one-out logistic regression probes at every layer, reports AUROC.
 
 ```bash
 python probing/run_probing.py --model qwen7b --gpu 0
